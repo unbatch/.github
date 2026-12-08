@@ -1,0 +1,39 @@
+name: Bug report
+description: Report an unexpected behavior, crash, or regression
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Clear and concise summary of what went wrong.
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction steps
+      description: Minimal steps, commands, or input needed to reproduce the issue.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. actual behavior
+      description: What you expected to happen and what happened instead.
+    validations:
+      required: false
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, CPU architecture, project version / commit hash, language/runtime version.
+      placeholder: |
+        - OS:
+        - Version / commit:
+        - Runtime / compiler:
+    validations:
+      required: false
